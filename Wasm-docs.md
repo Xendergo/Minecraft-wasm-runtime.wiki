@@ -20,3 +20,15 @@ import "wasi"
 
 export const language: i32 = 0;
 ```
+
+## Future languages
+These are languages I hope to support in the future, I might have to take stuff off the list due to technical problems, but hopefully not
+
+### Unknown
+Will error out when you try to do language specific stuff
+
+### Rust
+### Emscripten (c, c++)
+### JWebAssembly (JVM (Java, Kotlin, Scala, etc.))
+### .NET (C#, F#, Visual Basic)
+I'm very unsure about this one, since the only resources I could find about compiling c# to wasm are about web frameworks.
