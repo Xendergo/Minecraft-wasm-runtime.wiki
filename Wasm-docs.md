@@ -32,3 +32,6 @@ Will error out when you try to do language specific stuff
 ### JWebAssembly (JVM (Java, Kotlin, Scala, etc.))
 ### .NET (C#, F#, Visual Basic)
 I'm very unsure about this one, since the only resources I could find about compiling c# to wasm are about web frameworks.
+
+## Why do we need specific language support?
+Webassembly currently only supports numbers and specific reference types, like references to functions. This means that different languages can do whatever they like to make strings and arrays work, which means for any of those types to cross the boundary between wasm and minecraft, we have to know the language.
