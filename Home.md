@@ -1,0 +1,1 @@
+Welcome to the documentation for minecraft wasm runtime, I'll be using assemblyscript for the examples, since that's currently assemblyscript is the only language where using strings is supported.
