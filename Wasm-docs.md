@@ -8,6 +8,8 @@ To say what language you're compiling from, export an i32 called `language`. The
 #### Language IDs
 AssemblyScript - 0
 
+The language doesn't actually matter as long as you don't try to import or export reference types like strings or arrays. It's only used to determine how to convert those reference types into java objects.
+
 ### AssemblyScript
 To compile with WASI in AssemblyScript, have `import "wasi"` at the top of the file.
 You also want to compile with `exportRuntime` set to true.
